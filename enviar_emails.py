@@ -30,8 +30,7 @@ CORPO_EMAIL = """Olá {nome},
 Segue em anexo o contracheque referente ao mês de setembro.
 
 Atenciosamente,
-Eulalia
-DP/RN Backoffice - Logos
+Teste
 """
 
 # === 1. Ler planilha ===
